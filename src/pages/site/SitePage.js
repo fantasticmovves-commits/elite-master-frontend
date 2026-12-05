@@ -9,7 +9,7 @@ import { useLang } from "../context/LangContext";
 import { applySeo } from "./seo";
 function PageLoader() {
  return (
- );
+  );
 }
 export default function SitePage() {
  const { pathname } = useLocation();
@@ -27,7 +27,8 @@ export default function SitePage() {
  alive = false;
  };
  }, );
- useEffect(() => {
+
+useEffect(() => {
  if (!page) return;
  const seo = page.seo || {};
  applySeo({
@@ -36,9 +37,12 @@ export default function SitePage() {
  path: page.slug === "home" ? "/" : `/${page.slug}`,
  });
  }, );
- if (page === undefined) return ;
+
+if (page === undefined) return ;
  if (page === null) return ;
- return (
+
+return (
 
 );
 }
+```
