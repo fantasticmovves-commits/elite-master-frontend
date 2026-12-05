@@ -1,3 +1,4 @@
+```javascript
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import api from "../api";
@@ -9,8 +10,10 @@ import { useLang } from "../context/LangContext";
 import { applySeo } from "./seo";
 function PageLoader() {
  return (
-  );
+ );
 }
+```
+```javascript
 export default function SitePage() {
  const { pathname } = useLocation();
  const { lang, pick } = useLang();
@@ -27,7 +30,8 @@ export default function SitePage() {
  alive = false;
  };
  }, );
-
+```
+```javascript
 useEffect(() => {
  if (!page) return;
  const seo = page.seo || {};
@@ -36,13 +40,13 @@ useEffect(() => {
  description: seo?.description || "",
  path: page.slug === "home" ? "/" : `/${page.slug}`,
  });
- }, );
-
+}, );
 if (page === undefined) return ;
- if (page === null) return ;
-
-return (
-
-);
-}
+if (page === null) return ;
 ```
+```javascript
+function PageLoader() {
+ return (
+ );
+}
+// ...
