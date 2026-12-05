@@ -6,7 +6,7 @@ import Footer from "@/components/site/Footer";
 import { Blocks } from "@/components/site/Blocks";
 import NotFound from "@/pages/site/NotFound";
 import { useLang } from "@/context/LangContext";
-import { applySeo } from "@/seo";
+import { applySeo } from "@./seo";
 
 function PageLoader() {
     return (
