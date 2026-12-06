@@ -7,7 +7,7 @@ import Footer from "@/components/site/Footer";
 import Reveal, { SectionHead } from "@/components/site/Reveal";
 import { STR } from "@/i18n";
 import { useLang } from "@/context/LangContext";
-import { applySeo } from "@/seo";
+import { applySeo } from "@/pages/seo/seo";
 import { useEffect } from "react";
 import { imgSrc } from "@/admin/fields";
 
