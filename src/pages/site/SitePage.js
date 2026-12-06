@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
-import api from "../api";
-import Header from "../components/site/Header";
-import Footer from "../components/site/Footer";
-import { Blocks } from "../components/site/Blocks";
-import NotFound from "./site/NotFound";
-import { useLang } from "../context/LangContext";
-import { applySeo } from "./seo";
+import api from "@/api";
+import Header from "@/components/site/Header";
+import Footer from "@/components/site/Footer";
+import { Blocks } from "@/components/site/Blocks";
+import NotFound from "./NotFound";
+import { useLang } from "@/context/LangContext";
+import { applySeo } from "@/pages/seo";
 function PageLoader() {
     return (
         <div className="flex min-h-screen items-center justify-center">
