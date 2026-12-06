@@ -6,7 +6,7 @@ import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import NotFound from "@/pages/site/NotFound";
 import Reveal from "@/components/site/Reveal";
-import LeadForm, { FormContainer } from "@/components/site/LeadForm";
+import { LeadForm, FormContainer } from "@/components/site/LeadForm";
 import { STR } from "@/i18n";
 import { useLang } from "@/context/LangContext";
 import { applySeo } from "@/pages/seo/seo";
