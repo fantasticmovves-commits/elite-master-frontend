@@ -9,7 +9,7 @@ import Reveal from "@/components/site/Reveal";
 import LeadForm, { FormContainer } from "@/components/site/LeadForm";
 import { STR } from "@/i18n";
 import { useLang } from "@/context/LangContext";
-import { applySeo } from "@/seo";
+import { applySeo } from "@/pages/seo/seo";
 import { imgSrc } from "@/admin/fields";
 
 export default function BlogPost() {
