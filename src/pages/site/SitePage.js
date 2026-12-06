@@ -6,7 +6,7 @@ import Footer from "@/components/site/Footer";
 import { Blocks } from "@/components/site/Blocks";
 import NotFound from "./NotFound";
 import { useLang } from "@/context/LangContext";
-import { applySeo } from "@/pages/seo";
+import { applySeo } from "@/pages/seo/seo";
 function PageLoader() {
     return (
         <div className="flex min-h-screen items-center justify-center">
